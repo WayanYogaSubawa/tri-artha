@@ -15,7 +15,7 @@ const bebasNeue = Bebas_Neue({
 });
 
 export const metadata = {
-  title: "Tri Artha Manunggal",
+  title: "Jasa Kalibrasi Alat Ukur dan Alat Kesehatan | Tri Artha Manunggal",
   description: "Professional Calibration Industrial and Medical",
   icons: {
     icon: [
